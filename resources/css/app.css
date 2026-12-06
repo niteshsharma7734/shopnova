@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+@import 'swiper/css';
+@import 'swiper/css/navigation';
+@import 'swiper/css/pagination';
+@import 'aos/dist/aos.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Inter', ui-sans-serif, system-ui, sans-serif;
+    --color-nova-purple: #6C4CF1;
+    --color-nova-coral: #FF6B6B;
+    --color-nova-yellow: #FFBF47;
+    --color-nova-mint: #27C99A;
+    --color-nova-bg: #F5F6FA;
+    --color-nova-dark: #202334;
+}
+
+@layer base {
+    body {
+        background-color: #F5F6FA;
+        color: #202334;
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+    }
+}
+
+.nova-card {
+    @apply bg-white rounded-2xl border border-slate-200/70 shadow-sm transition-all duration-200;
+}
+
+.nova-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#6C4CF1] px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#5938df] focus:outline-none focus:ring-2 focus:ring-[#6C4CF1]/40 transition;
+}
+
+.nova-btn-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#202334] px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#2d3149] transition;
+}
+
+[x-cloak] {
+    display: none !important;
+}
